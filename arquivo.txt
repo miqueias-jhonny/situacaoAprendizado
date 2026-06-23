@@ -1,2 +1,2 @@
 "Antes do versionamento, o controle de arquivos era feito copiando pastas manualmente, o que causava perda de codigo. Para resolver isso, surgiram os Sistemas de Controle de Versao, que gravam o historico de alteracoes. Essa tecnologia evoluiu dos sistemas centralizados (como SVN) para os distribuidos
- 
+ Desenvolvimento: Em 2005, Linus Torvalds criou o Git, revolucionando o mercado com o modelo distribuido
